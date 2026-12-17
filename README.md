@@ -70,11 +70,10 @@ Benchmarked KNN, Decision Trees, K-Means, and Regression models on real-world da
 
 ## 📫 Connect With Me
 
-- Portfolio: [https://badineniharshith.github.io/Portfolio/](https://badineniharshith.github.io/Portfolio/)  
+- Portfolio: [https://harshith-badineni-portfolio.vercel.app/](https://harshith-badineni-portfolio.vercel.app/)  
 - LinkedIn: [https://www.linkedin.com/in/harshith-badineni-664b322b0/](https://www.linkedin.com/in/harshith-badineni-664b322b0/)  
 - GitHub: [https://github.com/badineniharshith](https://github.com/badineniharshith)  
 - Email: [badineniharshith.49@gmail.com](mailto:badineniharshith.49@gmail.com)  
-- Certificates: [badineniharshith.github.io/certificates](https://badineniharshith.github.io/certificates)  
 
 ---
 
